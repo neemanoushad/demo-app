@@ -247,3 +247,23 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+fixtures = [
+    {
+        "doctype": "Custom Field",
+        "filters": [
+            [
+                "name",
+                "in",
+                [
+                    "Lead-custom_campaigns", 
+                    "Lead-custom_section_break_ufqly",
+                    ],],],},
+                     {
+        "doctype": "Property Setter",
+        "filters": [["name", "in", (
+                    "Lead-campaign_name-hidden",
+                    "Lead-main-field_order"
+                )
+            ]
+        ],
+    },]
